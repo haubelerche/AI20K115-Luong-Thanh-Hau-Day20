@@ -1,0 +1,26 @@
+# Variant: critic enabled, longer graph budget (Bonus / Reviewer path).
+lab:
+  name: multi-agent-research-lab-critic-on
+  max_iterations: 8
+  timeout_seconds: 120
+  critic_enabled: true
+
+agents:
+  supervisor:
+    model: gpt-4o-mini
+    temperature: 0.0
+  researcher:
+    model: gpt-4o-mini
+    temperature: 0.2
+  analyst:
+    model: gpt-4o-mini
+    temperature: 0.1
+  writer:
+    model: gpt-4o-mini
+    temperature: 0.4
+
+benchmark:
+  queries:
+    - "Research GraphRAG state-of-the-art and write a 500-word summary"
+    - "Compare single-agent and multi-agent workflows for customer support"
+    - "Summarize production guardrails for LLM agents"
